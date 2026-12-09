@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="Privacy policy of Daily Math Grid (com.dailymathgrid.app): no account, no server of ours, game progress stored on your device; Google AdMob, Google Analytics for Firebase and Firebase Crashlytics.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F6F1E3" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14171C" media="(prefers-color-scheme: dark)">
+<title>Privacy Policy · Daily Math Grid</title>
+<style>
+  /* Paper colours; Night colours in dark mode. */
+  :root {
+    --bg: #F6F1E3; --panel: #EFE7D2; --ink: #1F1B16; --muted: #3D372D;
+    --rule: #5C5446; --link: #10304F; --accent: #FFE08A; --code: #E4D9BD;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #14171C; --panel: #1C2027; --ink: #F2EEE3; --muted: #D5D0C3;
+      --rule: #9AA3B0; --link: #9CC7FF; --accent: #4A3C0C; --code: #2A303A;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font: 1.0625rem/1.6 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  .skip { position: absolute; left: -999rem; top: 0; background: var(--accent); color: var(--ink); padding: .5rem 1rem; z-index: 1; }
+  .skip:focus { left: 1rem; top: 1rem; }
+  header, main, footer { max-width: 46rem; margin: 0 auto; padding: 0 1.25rem; }
+  header { padding-top: 2.5rem; }
+  h1 { font-size: clamp(1.75rem, 5vw, 2.25rem); line-height: 1.2; margin: 0 0 .75rem; }
+  h2 { font-size: 1.375rem; margin: 2.5rem 0 .75rem; padding-top: 1rem; border-top: 2px solid var(--rule); }
+  h3 { font-size: 1.125rem; margin: 1.75rem 0 .5rem; }
+  p, li { max-width: 70ch; }
+  ul, ol { padding-left: 1.5rem; }
+  li { margin: .3rem 0; }
+  a { color: var(--link); text-decoration-thickness: .08em; text-underline-offset: .15em; }
+  a:focus-visible, .skip:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; border-radius: 2px; }
+  code { font-family: ui-monospace, Consolas, Menlo, monospace; font-size: .92em; background: var(--code); padding: .05em .3em; border-radius: 4px; overflow-wrap: anywhere; }
+  .meta { margin: 0; padding: 1rem 1.25rem; background: var(--panel); border: 2px solid var(--rule); border-radius: 12px; display: grid; grid-template-columns: max-content 1fr; gap: .25rem 1rem; }
+  .meta dt { font-weight: 700; }
+  .meta dd { margin: 0; }
+  .summary { background: var(--panel); border-left: 6px solid var(--link); border-radius: 8px; padding: .75rem 1.25rem .75rem 2.25rem; }
+  nav ol { columns: 2 16rem; }
+  .steps li { margin: .45rem 0; }
+  kbd { font: inherit; font-weight: 700; }
+  footer { padding-top: 2rem; padding-bottom: 3rem; color: var(--muted); font-size: .95rem; }
+  @media print {
+    :root { --bg: #fff; --panel: #fff; --ink: #000; --muted: #000; --link: #000; }
+    .skip, nav { display: none; }
+    a[href^="http"]::after { content: " (" attr(href) ")"; font-size: .85em; }
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the policy</a>
+
+<header>
+  <h1>Privacy Policy: Daily Math Grid</h1>
+  <dl class="meta">
+    <dt>App</dt><dd>Daily Math Grid (Android package and iOS bundle ID <code>com.dailymathgrid.app</code>)</dd>
+    <dt>Contact</dt><dd><a href="mailto:support@graphposture.ca">support@graphposture.ca</a></dd>
+    <dt>Effective</dt><dd><time datetime="2026-12-08">2026-12-08</time></dd>
+  </dl>
+</header>
+
+<main id="main">
+  <p>This policy explains what information Daily Math Grid (“the app”, “we”, “us”) handles, who receives it, and the choices you have.</p>
+
+  <nav aria-labelledby="toc-title">
+    <h2 id="toc-title">Contents</h2>
+    <ol>
+      <li><a href="#short">The short version</a></li>
+      <li><a href="#device">Information stored only on your device</a></li>
+      <li><a href="#third-party">Information collected by third-party services</a></li>
+      <li><a href="#security">Security</a></li>
+      <li><a href="#children">Children</a></li>
+      <li><a href="#choices">Your choices and how to use them</a></li>
+      <li><a href="#changes">Changes to this policy</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ol>
+  </nav>
+
+  <section aria-labelledby="short">
+    <h2 id="short">1. The short version</h2>
+    <ul class="summary">
+      <li><strong>No account.</strong> The app has no sign-up, no login and no user profile. We never ask for your name, email address, phone number, contacts, photos or files.</li>
+      <li><strong>No server of ours.</strong> We do not run a backend. The app sends nothing to us.</li>
+      <li><strong>Your game stays on your device.</strong> Puzzle progress, streaks, statistics, hints, settings and your reminder time are stored only on your device, in a local SQLite database.</li>
+      <li><strong>Three Google services receive data</strong>, each only as described below: <strong>Google AdMob</strong> (ads), <strong>Google Analytics for Firebase</strong> (usage analytics, including in-app purchase events) and <strong>Firebase Crashlytics</strong> (crash reports).</li>
+      <li><strong>Nothing is sent in your first session.</strong> From the second session, the app first asks Google’s consent service whether a consent form applies where you are. Where the GDPR applies (for example in the European Economic Area, the UK and Switzerland), no ad is requested and no analytics or crash data is sent until you have answered the form, and analytics and crash reporting stay off unless you agree.</li>
+      <li><strong>All data the services collect travels encrypted</strong> (TLS / HTTPS).</li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="device">
+    <h2 id="device">2. Information stored only on your device</h2>
+    <p>The app keeps the following in a SQLite database inside its own storage on your device:</p>
+    <ul>
+      <li>puzzles you have played, your times and results, your streaks and statistics;</li>
+      <li>your hint balance, and whether you own “Remove ads”;</li>
+      <li>your settings (theme, sound, haptics, the daily reminder and its time);</li>
+      <li>what your consent answer means for analytics, so the app does not have to work it out again every time. (Google’s consent service keeps your choices themselves in the app’s standard settings storage on the device.)</li>
+    </ul>
+    <p>We cannot see this information. It never leaves your device through the app. <strong>Uninstalling the app deletes it.</strong> On Android, the app opts out of Android’s cloud backup, so a reinstall starts fresh. On iOS, if you back up your device with iCloud or a computer, Apple’s device backup may include the app’s data as part of your own backup.</p>
+    <p><strong>Daily reminder.</strong> If you turn on the reminder, it is a local notification scheduled on your device. No push service or push token is used.</p>
+    <p><strong>Sharing a result.</strong> The Share button hands one line of text (for example <code>Daily Math Grid 2026-12-06 · Hard · 02:41 · 0 hints</code>) to your device’s share sheet. Where it goes is up to you; nothing is sent to us.</p>
+    <p><strong>Purchases.</strong> “Remove ads” is bought through Google Play or the Apple App Store. We never receive your payment details. The store tells the app that the purchase succeeded, and the app records that on your device.</p>
+  </section>
+
+  <section aria-labelledby="third-party">
+    <h2 id="third-party">3. Information collected by third-party services</h2>
+    <p>The app includes software from Google that collects information directly from your device. We do not receive raw copies of it; we see reports and statistics in Google’s consoles.</p>
+
+    <h3 id="admob">Google AdMob (advertising)</h3>
+    <p>The app shows rewarded videos and interstitial ads from <strong>Google AdMob</strong>, <strong>starting from your second session</strong>, never in the first, and only after consent is resolved where it is required.</p>
+    <ul>
+      <li><strong>Collected:</strong> your IP address (used for approximate location), device identifiers (on Android the advertising ID and app set ID; on iOS the IDFV, and the IDFA only if you allow tracking), interactions with ads and the app (“product interactions”), and diagnostic and performance information (for example launch time and hang rate, crash information).</li>
+      <li><strong>Used for:</strong> advertising, analytics, and fraud prevention, security and compliance.</li>
+      <li><strong>Shared:</strong> Google describes this data as “collected and shared”: it is used by Google and its advertising partners. Where the law gives you the choice, ads are personalised only if you agree.</li>
+    </ul>
+    <p>Google AdMob is provided by Google. See the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use our services</a>.</p>
+
+    <h3 id="analytics">Google Analytics for Firebase (usage analytics and in-app purchase events)</h3>
+    <ul>
+      <li><strong>Collected:</strong> device identifiers (the app instance ID and the advertising ID), approximate location derived from your IP address, events about how the game is used (for example a session starting, the tutorial completed, a puzzle started, completed or abandoned, a hint used, a streak updated, the Share button pressed, the answer to the reminder question, a purchase completed, and ad events), Firebase’s own automatic events (for example first open, session and engagement time, app updates), and <strong>in-app purchase events</strong> (the product ID, name and price of “Remove ads”). It also records a few game properties: the install date, whether “Remove ads” is owned, the difficulty played most and the interface language.</li>
+      <li><strong>Not collected:</strong> your name, email address or any account information. There is none.</li>
+      <li><strong>Used for:</strong> analytics, to understand how the game is played and improve it.</li>
+      <li><strong>Shared:</strong> Firebase processes this data on our behalf. If our Firebase project is linked to AdMob or Google Ads, or Google Analytics data sharing with Google products is turned on, Google may also use this analytics data for advertising.</li>
+      <li><strong>When:</strong> only once the consent lookup has answered, from your second session on. Where no consent is required, or where a form of another law than the GDPR applies (for example a US state privacy form, which concerns ads), collection starts then. Where the GDPR applies, it starts only if you agree to storing and reading information on your device, measuring content performance, and developing and improving products. If you refuse, collection stays off. Until there is an answer, events wait in the app’s memory (never on disk): they are sent if collection is allowed, and discarded if you refuse or the app closes first. Nothing from your first session is sent at that time. The one exception is your first tutorial win: it is kept on the device and sent from a later session if collection is allowed.</li>
+    </ul>
+    <p>See <a href="https://firebase.google.com/support/privacy">Firebase privacy and security</a> and <a href="https://support.google.com/analytics/answer/6004245">Safeguarding your data (Google Analytics)</a>.</p>
+
+    <h3 id="crashlytics">Firebase Crashlytics (crash logs and device diagnostics)</h3>
+    <ul>
+      <li><strong>Collected when the app crashes:</strong> the stack trace and the app’s state at the crash, device metadata (for example device model and operating system version), and a Crashlytics installation identifier used to count affected users.</li>
+      <li><strong>Used for:</strong> finding and fixing crashes (app functionality) and analytics.</li>
+      <li><strong>When:</strong> under the same consent gate as analytics. A crash report made before consent is resolved stays on the device, unsent; it is sent only if a later answer allows it, and it is deleted if you refuse.</li>
+      <li><strong>Kept:</strong> Firebase keeps crash stack traces and their identifiers for 90 days before starting to remove them.</li>
+    </ul>
+    <p>See <a href="https://firebase.google.com/support/privacy">Firebase privacy and security</a>.</p>
+
+    <h3 id="not-collected">What none of these services receive from the app</h3>
+    <p>Name, email address, user IDs, postal address, phone number, contacts, photos, files, messages, calendar, health information, precise location, web history, in-app search or any content you create.</p>
+  </section>
+
+  <section aria-labelledby="security">
+    <h2 id="security">4. Security</h2>
+    <p>All information the services above collect is <strong>encrypted in transit</strong> using TLS / HTTPS. The app sends nothing of its own over the network.</p>
+  </section>
+
+  <section aria-labelledby="children">
+    <h2 id="children">5. Children</h2>
+    <p>Daily Math Grid is intended for a general audience aged <strong>13 and over</strong>. It is <strong>not directed at children under 13</strong>, and we do not knowingly collect personal information from children under 13. If you believe a child under 13 has used the app and that information about them was collected by the services above, contact us at <a href="mailto:support@graphposture.ca">support@graphposture.ca</a> and we will help have it deleted.</p>
+  </section>
+
+  <section aria-labelledby="choices">
+    <h2 id="choices">6. Your choices and how to use them</h2>
+
+    <h3 id="android-ad-id">6.1 Reset or delete your Android advertising ID</h3>
+    <ol class="steps">
+      <li>Open your phone’s <kbd>Settings</kbd>.</li>
+      <li>Tap <kbd>Google</kbd>, then <kbd>Ads</kbd> (on some phones: <kbd>Settings → Privacy → Ads</kbd>).</li>
+      <li>Tap <kbd>Reset advertising ID</kbd> to get a new one, or <kbd>Delete advertising ID</kbd> to remove it. After deleting it, apps receive a string of zeros instead of an ID and cannot use it for personalised ads.</li>
+    </ol>
+
+    <h3 id="ios-tracking">6.2 Manage tracking (the IDFA) on iPhone and iPad</h3>
+    <ol class="steps">
+      <li>Open <kbd>Settings</kbd>.</li>
+      <li>Tap <kbd>Privacy &amp; Security</kbd>, then <kbd>Tracking</kbd>.</li>
+      <li>Turn off <kbd>Daily Math Grid</kbd> to stop the app using the advertising identifier, or turn off <kbd>Allow Apps to Request to Track</kbd> for every app. The app only asks for tracking permission after explaining why, and the game works the same whatever you choose. Apple explains this in <a href="https://support.apple.com/en-us/102420">If an app asks to track your activity</a>.</li>
+    </ol>
+
+    <h3 id="consent">6.3 Revisit your ad and data consent choices (GDPR and US state laws)</h3>
+    <p>Where the GDPR requires your consent (for example in the EEA, the UK and Switzerland), the app shows Google’s consent form before any ad is requested or any analytics or crash data is sent, and your answer decides both. Where a US state law gives you a right to opt out of the sale or sharing of personal information for advertising, Google’s form lets you make that choice for ads; usage analytics and crash reports continue. To change your answer later:</p>
+    <ol class="steps">
+      <li>Open the app and go to <kbd>Settings</kbd>.</li>
+      <li>Tap <kbd>Ad privacy choices</kbd> and change your choices. The app follows the new answer at once.</li>
+    </ol>
+    <p>“Ad privacy choices” appears from your second session on, after the app has checked with Google’s consent service, and only where that service says you must be able to change your choice. Whether or not you see it, you can reset or delete your advertising ID (<a href="#android-ad-id">6.1</a>), limit tracking on iOS (<a href="#ios-tracking">6.2</a>) or uninstall the app.</p>
+
+    <h3 id="delete">6.4 Delete your data, or ask a question</h3>
+    <ul>
+      <li><strong>Data on your device:</strong> uninstall the app. That deletes all of it.</li>
+      <li><strong>Data held by Google:</strong> on Android, Google says resetting the advertising ID (<a href="#android-ad-id">6.1</a>) also resets the analytics app-instance identifier, breaking the link to data collected before (<a href="https://support.google.com/analytics/answer/6004245">Safeguarding your data</a>). Because the app has no account, we cannot look you up by name or email. If you write to us, we will tell you what we can do and, where data belonging to your device can be identified, ask Google to delete it.</li>
+      <li><strong>Contact:</strong> email <a href="mailto:support@graphposture.ca">support@graphposture.ca</a> with any privacy or data-deletion question. Depending on where you live (for example under the GDPR, the UK GDPR, Canadian privacy law or US state laws), you may have rights to access, correct, delete or object to the processing of personal information, and to complain to your data protection authority.</li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="changes">
+    <h2 id="changes">7. Changes to this policy</h2>
+    <p>If what the app collects changes, we will update this policy and its effective date before the change reaches the app stores.</p>
+  </section>
+
+  <section aria-labelledby="contact">
+    <h2 id="contact">8. Contact</h2>
+    <p>Daily Math Grid: <a href="mailto:support@graphposture.ca">support@graphposture.ca</a></p>
+  </section>
+</main>
+
+<footer>
+  <p>Daily Math Grid · <code>com.dailymathgrid.app</code> · Effective <time datetime="2026-12-08">2026-12-08</time></p>
+</footer>
+</body>
+</html>
