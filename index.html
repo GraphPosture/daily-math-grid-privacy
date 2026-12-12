@@ -66,7 +66,7 @@
     <dt>Developer</dt><dd>GraphPosture Security Inc.</dd>
     <dt>Contact</dt><dd><a href="mailto:support@graphposture.ca">support@graphposture.ca</a></dd>
     <dt>Effective</dt><dd><time datetime="2026-12-08">2026-12-08</time></dd>
-    <dt>Updated</dt><dd><time datetime="2026-12-09">2026-12-09</time> (developer named; no change to what is collected)</dd>
+    <dt>Updated</dt><dd><time datetime="2026-12-12">2026-12-12</time> (how to delete your data, what is kept and for how long; no change to what is collected)</dd>
   </dl>
 </header>
 
@@ -186,11 +186,31 @@
     <p>“Ad privacy choices” appears from your second session on, after the app has checked with Google’s consent service, and only where that service says you must be able to change your choice. Whether or not you see it, you can reset or delete your advertising ID (<a href="#android-ad-id">6.1</a>), limit tracking on iOS (<a href="#ios-tracking">6.2</a>) or uninstall the app.</p>
 
     <h3 id="delete">6.4 Delete your data, or ask a question</h3>
+    <p>Daily Math Grid has no account, so there is no account to delete. This is how to delete the data the app and its services hold, what is kept, and for how long.</p>
+    <h4>How to delete your data</h4>
+    <ol>
+      <li><strong>On your device, at once:</strong> uninstall Daily Math Grid. On Android you can instead open <strong>Settings → Apps → Daily Math Grid → Storage</strong> and tap <strong>Clear storage</strong>.</li>
+      <li><strong>Your advertising ID, at once:</strong> reset or delete it (<a href="#android-ad-id">6.1</a>). On Android, Google says this also resets the analytics app-instance identifier, which breaks the link to data collected before (<a href="https://support.google.com/analytics/answer/6004245">Safeguarding your data</a>).</li>
+      <li><strong>Analytics and crash data held by Google for us:</strong> email <a href="mailto:support@graphposture.ca?subject=Daily%20Math%20Grid%3A%20delete%20my%20data">support@graphposture.ca</a> with the subject <strong>“Daily Math Grid: delete my data”</strong>. Tell us your device model, your country, roughly when you installed the app and, for a crash, when it happened. You do not need to reinstall the app, and you do not need to give your name. We answer within 30 days.</li>
+    </ol>
+    <p>Because there is no account, we cannot look you up by name or email. We delete the records we can match to your device from what you tell us. If we cannot match any, we will say so; those records are then deleted on the schedule below.</p>
+    <h4>What is deleted</h4>
     <ul>
-      <li><strong>Data on your device:</strong> uninstall the app. That deletes all of it.</li>
-      <li><strong>Data held by Google:</strong> on Android, Google says resetting the advertising ID (<a href="#android-ad-id">6.1</a>) also resets the analytics app-instance identifier, breaking the link to data collected before (<a href="https://support.google.com/analytics/answer/6004245">Safeguarding your data</a>). Because the app has no account, we cannot look you up by name or email. If you write to us, we will tell you what we can do and, where data belonging to your device can be identified, ask Google to delete it.</li>
-      <li><strong>Contact:</strong> email <a href="mailto:support@graphposture.ca">support@graphposture.ca</a> with any privacy or data-deletion question. Depending on where you live (for example under the GDPR, the UK GDPR, Canadian privacy law or US state laws), you may have rights to access, correct, delete or object to the processing of personal information, and to complain to your data protection authority.</li>
+      <li>Everything the app stores on your device: puzzles, results, streaks, statistics, hints, settings, the reminder and your saved consent answer (step 1).</li>
+      <li>The analytics records matched to your device: app interactions, in-app purchase events, approximate location and device identifiers (step 3).</li>
+      <li>The crash reports and device diagnostics matched to your device (step 3).</li>
     </ul>
+    <h4>What is kept, and for how long</h4>
+    <ul>
+      <li><strong>Analytics events</strong> (Google Analytics for Firebase): 2 months, then deleted automatically.</li>
+      <li><strong>Analytics data tied to a device identifier, and key events such as a purchase:</strong> 14 months after your last activity in the app, then deleted automatically.</li>
+      <li><strong>Analytics reports that are only totals</strong> (for example the number of players in a country): kept with no set end. They do not identify you or your device.</li>
+      <li><strong>Crash reports</strong> (Firebase Crashlytics): 90 days, after which Firebase starts to remove them from its live and backup systems.</li>
+      <li><strong>Advertising data</strong> (Google AdMob): kept by Google under its own policy; we cannot delete it for you. Google says it anonymises advertising data in its server logs by removing part of the IP address after 9 months and cookie information after 18 months (<a href="https://policies.google.com/technologies/retention">How Google retains data</a>).</li>
+      <li><strong>Purchase records:</strong> Google Play or the Apple App Store keeps the record of a “Remove ads” purchase under its own policy, for example for refunds, tax and to restore your purchase. Deleting your data does not cancel the purchase: you can restore it after a reinstall.</li>
+      <li><strong>Your emails to us:</strong> up to 12 months after the request is closed, to show that we handled it.</li>
+    </ul>
+    <p><strong>Questions and your rights.</strong> Email <a href="mailto:support@graphposture.ca">support@graphposture.ca</a> with any privacy question. Depending on where you live (for example under the GDPR, the UK GDPR, Canadian privacy law or US state laws), you may have rights to access, correct, delete or object to the processing of personal information, and to complain to your data protection authority.</p>
   </section>
 
   <section aria-labelledby="changes">
@@ -205,7 +225,7 @@
 </main>
 
 <footer>
-  <p>Daily Math Grid · <code>com.dailymathgrid.app</code> · © GraphPosture Security Inc. · Effective <time datetime="2026-12-08">2026-12-08</time>, updated <time datetime="2026-12-09">2026-12-09</time></p>
+  <p>Daily Math Grid · <code>com.dailymathgrid.app</code> · © GraphPosture Security Inc. · Effective <time datetime="2026-12-08">2026-12-08</time>, updated <time datetime="2026-12-12">2026-12-12</time></p>
 </footer>
 </body>
 </html>
